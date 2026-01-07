@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="t1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#3a7bd5"/>
+      <stop offset="100%" stop-color="#00d2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#t1)"/>
+  <g transform="translate(80,100)" opacity="0.95">
+    <path d="M1200 380c-90-40-220-30-300 30-70 50-120 140-220 180-80 32-160-10-220-70-50-50-110-80-180-80-40 0-80 10-120 30" fill="#fff" opacity="0.08"/>
+    <g fill="#fff">
+      <circle cx="1200" cy="200" r="40" opacity="0.18"/>
+      <path d="M260 320c0-80 130-160 240-160s140 80 240 80 210-48 310 8" stroke="#fff" stroke-width="2" fill="none" opacity="0.9"/>
+    </g>
+  </g>
+  <g transform="translate(80,580)" fill="#fff">
+    <text x="0" y="0" font-family="Segoe UI,Arial" font-weight="700" font-size="48">Voyages Évasion</text>
+    <text x="0" y="40" font-family="Segoe UI,Arial" font-size="20">Destinations choisies, voyages sur-mesure</text>
+  </g>
+</svg>

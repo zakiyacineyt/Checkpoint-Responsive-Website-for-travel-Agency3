@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffafbd"/>
+      <stop offset="100%" stop-color="#ffc3a0"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f7b42c"/>
+      <stop offset="100%" stop-color="#fc575e"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g1)"/>
+  <g transform="translate(120,100)">
+    <ellipse cx="620" cy="420" rx="420" ry="220" fill="url(#g2)" opacity="0.18"/>
+    <g transform="translate(80,40)">
+      <g fill="#fff">
+        <path d="M310 200c-40-40-110-40-150 0-20 20-20 50 0 70 30 30 100 30 140 0 20-15 30-40 10-70z" opacity="0.95"/>
+        <circle cx="240" cy="120" r="10"/>
+        <circle cx="270" cy="160" r="8"/>
+      </g>
+      <g transform="translate(380,80)" fill="#fff" opacity="0.9">
+        <path d="M0 60c20 10 40 10 60 0l40-10 20-20c0-20-10-30-30-30H30C10 0 0 20 0 40v20z"/>
+        <rect x="8" y="24" width="84" height="6" rx="3"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(60,620)" fill="#fff" opacity="0.9">
+    <text x="0" y="0" font-family="Segoe UI,Arial" font-weight="700" font-size="48">Le Délice</text>
+    <text x="0" y="40" font-family="Segoe UI,Arial" font-size="20">Cuisine artisanale & produits de saison</text>
+  </g>
+</svg>
